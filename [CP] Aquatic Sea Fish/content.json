@@ -13,11 +13,27 @@
             "AllowValues": "Default, Reduced, Minimal",
             "Default": "Default"
         },
+        "Special Orders": {
+            "AllowValues": "Default, Disabled",
+            "Default": "Default"
+        },
         "Mail": {
             "AllowValues": "Default, Reduced",
             "Default": "Default"
         },
+        "Fish Reactions": {
+            "AllowValues": "Default, Disabled",
+            "Default": "Default"
+        },
+        "Garbage Can Drops": {
+            "AllowValues": "Default, Disabled",
+            "Default": "Default"
+        },
         "Perfection": {
+            "AllowValues": "Default, Disabled",
+            "Default": "Default"
+        },
+        "Shop Stock": {
             "AllowValues": "Default, Disabled",
             "Default": "Default"
         }
@@ -48,7 +64,10 @@
         },
         {
             "Action": "Include",
-            "FromFile": "code/Events/orders.json"
+            "FromFile": "code/Events/orders.json",
+            "When": {
+                "Special Orders": "Default"
+            }
         },
         {
             "Action": "Include",
@@ -56,11 +75,32 @@
         },
         {
             "Action": "Include",
-            "FromFile": "code/NPCs/dialogue.json, code/NPCs/gifts.json"
+            "FromFile": "code/NPCs/dialogue.json",
+            "When": {
+                "Fish Reactions": "Default"
+            }
         },
         {
             "Action": "Include",
-            "FromFile": "code/Other/config.json, code/Other/tailoring.json, code/Other/garbage.json, code/Other/shops.json"
+            "FromFile": "code/NPCs/gifts.json"
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Other/config.json, code/Other/tailoring.json"
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Other/garbage.json",
+            "When": {
+                "Garbage Can Drops": "Default"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Other/shops.json",
+            "When": {
+                "Shop Stock": "Default"
+            }
         },
         {
             "Action": "Include",

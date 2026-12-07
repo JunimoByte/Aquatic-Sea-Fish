@@ -113,13 +113,6 @@
         },
         {
             "Action": "Include",
-            "FromFile": "code/Compat/Mods/SunriseApartments/compat.json",
-            "When": {
-                "HasMod": "Sivarior.SunriseApartments"
-            }
-        },
-        {
-            "Action": "Include",
             "FromFile": "code/Compat/Mods/TillyTea/compat.json",
             "When": {
                 "HasMod": "Wem.Bundle"

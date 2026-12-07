@@ -58,6 +58,11 @@
                     "ItemId": "(O){{ModId}}_AppleSnail",
                     "Condition": "LOCATION_Season Here Summer"
                 },
+                "{{ModId}}_OrangeSnail": {
+                    "Id": "{{ModId}}_OrangeSnail",
+                    "ItemId": "(O){{ModId}}_OrangeSnail",
+                    "Condition": "LOCATION_Season Here Summer"
+                },
                 "{{ModId}}_TreeSpiderCrab": {
                     "Id": "{{ModId}}_TreeSpiderCrab",
                     "ItemId": "(O){{ModId}}_TreeSpiderCrab",
@@ -136,6 +141,9 @@
                     "FishAreaId": "{{AreaId}}"
                 },
                 "{{ModId}}_AppleSnail": {
+                    "FishAreaId": "{{AreaId}}"
+                },
+                "{{ModId}}_OrangeSnail": {
                     "FishAreaId": "{{AreaId}}"
                 },
                 "{{ModId}}_TreeSpiderCrab": {

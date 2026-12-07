@@ -22,6 +22,13 @@
                     "Id": "{{ModId}}_Gingerfin",
                     "ItemId": "(O){{ModId}}_Gingerfin",
                     "Condition": "LOCATION_Season Here Winter"
+                },
+                "{{ModId}}_PrismaticMermaidTear": {
+                    "Id": "{{ModId}}_PrismaticMermaidTear",
+                    "ItemId": "(O){{ModId}}_PrismaticMermaidTear",
+                    "Condition": "LOCATION_Season Here Winter, TIME 2300 2600, PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_MermaidTear",
+                    "MinFishingLevel": 10,
+                    "Chance": 0.008
                 }
             }
         },
@@ -43,6 +50,9 @@
                     "FishAreaId": "{{AreaId}}"
                 },
                 "{{ModId}}_Gingerfin": {
+                    "FishAreaId": "{{AreaId}}"
+                },
+                "{{ModId}}_PrismaticMermaidTear": {
                     "FishAreaId": "{{AreaId}}"
                 }
             }

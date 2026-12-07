@@ -281,7 +281,7 @@
                 "{{ModId}}_QuestWillyStormyHunt_Trigger": {
                     "Id": "{{ModId}}_QuestWillyStormyHunt_Trigger",
                     "Trigger": "LocationChanged",
-                    "Condition": "LOCATION_NAME Here IslandSouth IslandSouthEast IslandWest, WEATHER Here GreenRain Storm Rain, TIME 600 800, PLAYER_HEARTS Current Willy 8, PLAYER_BASE_FISHING_LEVEL Current 10, !PLAYER_HAS_MAIL Current {{ModId}}_QuestWillyStormyHuntLetter",
+                    "Condition": "LOCATION_NAME Here IslandSouth IslandSouthEast IslandWest, WEATHER Here GreenRain Storm Rain, TIME 600 1200, PLAYER_HEARTS Current Willy 8, PLAYER_BASE_FISHING_LEVEL Current 10, !PLAYER_HAS_MAIL Current {{ModId}}_QuestWillyStormyHuntLetter",
                     "Actions": [
                         "AddMail Current {{ModId}}_QuestWillyStormyHuntLetter tomorrow"
                     ]
@@ -868,7 +868,16 @@
                     "Actions": [
                         "AddMail Current {{ModId}}_WillyGingerIslandRuinsLetter now"
                     ]
-                },
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/TriggerActions",
+            "When": {
+                "Shop Stock": "Default"
+            },
+            "Entries": {
                 "{{ModId}}_GusSeafoodDishLetter_Trigger": {
                     "Id": "{{ModId}}_GusSeafoodDishLetter_Trigger",
                     "Trigger": "DayStarted",

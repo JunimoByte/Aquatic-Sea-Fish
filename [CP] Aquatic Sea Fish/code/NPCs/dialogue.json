@@ -28,6 +28,22 @@
                 "fishCaught_{{ModId}}_HauntedDollfish": "{{i18n:{{ModId}}_WillyFishCaught_HauntedDollfish}}",
                 "fishCaught_{{ModId}}_Beardfish": "{{i18n:{{ModId}}_WillyFishCaught_Beardfish}}"
             }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Krobus",
+            "Entries": {
+                "fishCaught_{{ModId}}_Spooktopus": "{{i18n:{{ModId}}_KrobusFishCaught_Spooktopus}}",
+                "fishCaught_{{ModId}}_HauntedDollfish": "{{i18n:{{ModId}}_KrobusFishCaught_HauntedDollfish}}"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Wizard",
+            "Entries": {
+                "fishCaught_{{ModId}}_Spooktopus": "{{i18n:{{ModId}}_WizardFishCaught_Spooktopus}}",
+                "fishCaught_{{ModId}}_HauntedDollfish": "{{i18n:{{ModId}}_WizardFishCaught_HauntedDollfish}}"
+            }
         }
     ]
 }

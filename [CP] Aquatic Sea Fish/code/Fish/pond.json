@@ -2590,6 +2590,58 @@
                             "Color": "#E68A26"
                         }
                     ]
+                },
+                "{{ModId}}_OrangeSnail": {
+                    "Id": "id_(O){{ModId}}_OrangeSnail",
+                    "RequiredTags": [
+                        "id_(O){{ModId}}_OrangeSnail"
+                    ],
+                    "SpawnTime": 5,
+                    "ProducedItems": [
+                        {
+                            "RequiredPopulation": 0,
+                            "Chance": 0.65,
+                            "ItemID": "(O)152", // Seaweed
+                            "MinStack": 1,
+                            "MaxStack": 2
+                        },
+                        {
+                            "RequiredPopulation": 3,
+                            "Chance": 0.2,
+                            "ItemID": "(O)648", // Coleslaw
+                            "MinStack": 1,
+                            "MaxStack": 1
+                        },
+                        {
+                            "RequiredPopulation": 5,
+                            "Chance": 0.1,
+                            "ItemID": "(O)610", // Fruit Salad
+                            "MinStack": 1,
+                            "MaxStack": 1
+                        },
+                        {
+                            "RequiredPopulation": 5,
+                            "Chance": 0.05,
+                            "ItemID": "(O)634", // Orange
+                            "MinStack": 2,
+                            "MaxStack": 3
+                        },
+                        {
+                            "RequiredPopulation": 0,
+                            "Chance": 0.2,
+                            "ItemID": "(O)812", // Roe
+                            "MinStack": 1,
+                            "MaxStack": 1
+                        }
+                    ],
+                    "PopulationGates": {
+                        "4": [
+                            "(O)634 3" // Orange ×3
+                        ],
+                        "7": [
+                            "(O)907 1" // Tropical Curry ×1
+                        ]
+                    }
                 }
             }
         }

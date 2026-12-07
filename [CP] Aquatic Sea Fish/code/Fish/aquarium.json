@@ -51,7 +51,8 @@
                 "{{ModId}}_BlueDolphin": "47/fish/////Mods\\{{ModId}}\\AquariumSprite",
                 "{{ModId}}_MagmaSunburst": "48/fish/////Mods\\{{ModId}}\\AquariumSprite",
                 "{{ModId}}_HauntedDollfish": "49/fish/////Mods\\{{ModId}}\\AquariumSprite",
-                "{{ModId}}_Beardfish": "50/fish/////Mods\\{{ModId}}\\AquariumSprite"
+                "{{ModId}}_Beardfish": "50/fish/////Mods\\{{ModId}}\\AquariumSprite",
+                "{{ModId}}_OrangeSnail": "37/crawl/////Mods\\{{ModId}}\\AquariumSprite"
             }
         }
     ]

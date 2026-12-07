@@ -68,10 +68,6 @@
       "IsRequired": false
     },
     {
-      "UniqueId": "Sivarior.SunriseApartments",
-      "IsRequired": false
-    },
-    {
       "UniqueId": "mistyspring.GiEXredux",
       "IsRequired": false
     },

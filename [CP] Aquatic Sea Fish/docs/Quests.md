@@ -100,6 +100,5 @@ Special orders are registered in `Data/SpecialOrders` for both the Pelican Town 
 | **Town** | **Ginger Island Research** | Demetrius | Repeatable (`island`) | 2,000g + 250 Friendship |
 | **Town** | **The Coastal Smokehouse** | Willy | Repeatable (`Ship` Smoked Fish) | 2,000g + 15 Deluxe Bait + 250 Friendship |
 | **Town** | **Coastal Companions** | Linus | Non-repeatable (`season_spring`, Lvl 8+) | 1 Ancient Fruit + 500 Friendship |
-| **Town** | **Prismatic Tears** | Willy | Non-repeatable Master Challenge | 1 Prismatic Mermaid's Tear + 500 Friendship |
 | **Qi** | **Forbidden Predators** | Qi | Repeatable (Qi Walnut Room Board) | 25 Qi Gems |
 | **Qi** | **Island Population Control** | Qi | Repeatable (Catch 30 Island Critters) | 20 Qi Gems |

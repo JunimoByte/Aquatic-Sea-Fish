@@ -34,6 +34,7 @@ Gingerfin – Winter, 10 AM – 6 PM, only when snowing, found at Beach & Submar
 
 Pufferjelly – Summer, 8 AM – 12 PM, rainy, found at Ginger Island, fishing level 10
 Apple Snail – Summer, 4 PM – 2 AM, any weather, found at Ginger Island
+Orange Snail – Summer, 4 PM – 2 AM, any weather, found at Ginger Island
 Tree Spider Crab – Summer, 8 PM – 2 AM, any weather, found at Ginger Island
 Yellowtail – Summer, 11 AM – 3 PM, sunny, found at Ginger Island
 Mossy Eel – Summer, 12 PM – 6 PM, green rain, found at Beach
@@ -43,6 +44,9 @@ Whale Shark – Summer, 10 AM – 5 PM, sunny, found at Ginger Island, fishing l
 Santafish – Winter, 4 PM – 12 AM, only when snowing, found at Beach, fishing level 7+
 Lemon Shark – Summer, 5 PM – 12 AM, sunny, found at Ginger Island, fishing level 6+
 Blue Dolphin – Summer, 6 AM – 12 PM, any weather, found at Ginger Island, fishing level 7+
-Magma Sunburst – All Seasons, 6 PM – 8 PM, sunny, found at Ginger Island (Legendary), fishing level 10
+Magma Sunburst – Summer, 6 PM – 8 PM, sunny, found at Ginger Island (Legendary), fishing level 10
 Haunted Dollfish – Fall, 10 PM – 2 AM, any weather, found at Beach, fishing level 7+
 Beardfish – Summer, 6 AM – 10 AM, sunny, found at Beach (Legendary), fishing level 5+
+
+Prismatic Mermaid’s Tear – Winter 15, 16, and 17, 11 PM – 2 AM, any weather, found in Submarine, fishing level 10+, after catching Mermaid’s Tear (0.8% chance)
+Golden Rubber Duck – Received from Yoba in the mail (20% daily chance after having 10 Rubber Ducks in inventory and receiving both Three Witnesses letters)

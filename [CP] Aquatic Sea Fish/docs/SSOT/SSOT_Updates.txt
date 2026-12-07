@@ -1,0 +1,49 @@
+# Aquatic Sea Fish 2.0.0
+
+## Added:
+
+Added 4 new fish: Haunted Dollfish, Magma Sunburst, Beardfish, and Orange Snail
+Added 2 new objects: Golden Rubber Duck (via Yoba mail chain) and Prismatic Mermaid Tear (ultra-rare Night Market Submarine catch)
+Added 9 new Special Orders
+Added 16 new letters (including Willy late-game/location letters, Master & Legendary Angler letters, Pappy's letter, Krobus thank-you letter, Gus's Seafood Special letter, and the Rubber Duck questline)
+Added rotating stock to the Night Market Traveling Cart (Winter 15–17)
+Added unlockable shop stock across town:
+- Willy's Fish Shop: Curiosity Lure (5,000g) and Quality Bobber (3,500g) on rainy days after catching Marlin / Mahi-Mahi
+- The Stardrop Saloon: Dish o' The Sea (450g) on Fridays and Saturdays after receiving Gus's letter
+- Night Market Magic Shop Boat: Seafoam Pudding (7,500g) on Winter 15–17 after catching Spooktopus
+- Island Trader: Humphead Wrasse (5 Cinder Shards) after catching Humphead Wrasse
+Added ability to find rare mod objects and fish in garbage cans
+Added roe to all fish ponds (plus a custom fish pond for Blue Dolphin)
+Added gift tastes and custom gift reactions for 15+ villagers
+Added Whale Shark caught dialogue for Willy
+Added Rubber Duck spawning in duck ponds
+Added new configuration options:
+- Fish Difficulty: added Hardcore mode
+- Protected Edibility: added Wildlife Protection and Maximum Protection modes
+- Quests: added Reduced and Minimal options (plus scaled Special Orders)
+- Special Orders: added Disabled option (toggles modded Special Orders separately)
+- Mail: added Reduced option
+- Fish Reactions: added Disabled option (toggles villager catch reaction dialogue)
+- Garbage Can Drops: added Disabled option (toggles modded trash can loot)
+- Perfection: added Disabled option (excludes mod items from Fishing & Shipping perfection)
+- Shop Stock: added Disabled option (toggles modded rotating/unlockable shop items)
+Added compatibility for Cotton Cloud and NeonZuzu
+
+## Changed:
+
+Changed some fish to also spawn in the Witch's Swamp (and SVE's Forbidden Maze)
+Changed Willy's seasonal letters to include all newly added seasonal fish
+Changed Willy's "The Smoked Catch" Special Order to "The Mainland Order" (ship 20 ocean fish)
+Changed pond data to use MinStack and MaxStack instead of deprecated MinQuality and MaxQuality
+Changed ESE and Trolley Expansion compatibility to spawn Beach fish instead of Ginger Island fish
+Updated descriptions for fish and objects (including Apple Snail)
+Updated fish, aquarium, and object sprites
+
+## Fixed:
+
+Fixed Whale Shark dialogue not popping up
+Fixed Blue Dolphin not having a custom fish pond
+Fixed Legendary Angler letter checking Lava Eel instead of Legendary fish
+Fixed Humphead Wrasse being able to appear as a Ginger Island tutorial fish
+Fixed Alaskan King Salmon using a custom color tag instead of vanilla color_white
+Fixed letter typos and line-break formatting in letters (including Arumi compat letters)

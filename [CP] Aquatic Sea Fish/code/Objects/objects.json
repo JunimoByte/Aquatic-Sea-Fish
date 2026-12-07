@@ -188,7 +188,7 @@
                     "Description": "{{i18n:{{ModId}}_PrismaticMermaidTear.description}}",
                     "Type": "Basic",
                     "Category": 0,
-                    "Price": 25000,
+                    "Price": 10000,
                     "Texture": "Mods/{{ModId}}/ObjectSprite",
                     "SpriteIndex": 8,
                     "Edibility": -300,
@@ -199,6 +199,8 @@
                     "ContextTags": [
                         "item_asf_prismaticmermaidtear",
                         "fish_nonfish",
+                        "fish_skip_minigame",
+                        "season_winter",
                         "color_prismatic"
                     ]
                 }

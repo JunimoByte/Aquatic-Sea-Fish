@@ -36,6 +36,7 @@
                 "AcceptGift_(O){{ModId}}_Gingerfin": "{{i18n:{{ModId}}_GiftWillyGingerfin}}",
                 "AcceptGift_(O){{ModId}}_Pufferjelly": "{{i18n:{{ModId}}_GiftWillyPufferjelly}}",
                 "AcceptGift_(O){{ModId}}_AppleSnail": "{{i18n:{{ModId}}_GiftWillyAppleSnail}}",
+                "AcceptGift_(O){{ModId}}_OrangeSnail": "{{i18n:{{ModId}}_GiftWillyOrangeSnail}}",
                 "AcceptGift_(O){{ModId}}_TreeSpiderCrab": "{{i18n:{{ModId}}_GiftWillyTreeSpiderCrab}}",
                 "AcceptGift_(O){{ModId}}_Yellowtail": "{{i18n:{{ModId}}_GiftWillyYellowtail}}",
                 "AcceptGift_(O){{ModId}}_MossyEel": "{{i18n:{{ModId}}_GiftWillyMossyEel}}",
@@ -195,7 +196,7 @@
                         "Willy",
                         5
                     ],
-                    "Value": "{{ModId}}_HauntedDollfish {{ModId}}_PacificJellyfish {{ModId}}_PinkJellyfish {{ModId}}_BlueJellyfish {{ModId}}_FlameJellyfish {{ModId}}_Broombell {{ModId}}_SeaTurtle {{ModId}}_Yellowtail {{ModId}}_TreeSpiderCrab {{ModId}}_AppleSnail {{ModId}}_Ghoulgill {{ModId}}_GardenSnail {{ModId}}_HermitCrab {{ModId}}_PinkHermitCrab {{ModId}}_OrangeStarfish {{ModId}}_Scallop",
+                    "Value": "{{ModId}}_HauntedDollfish {{ModId}}_PacificJellyfish {{ModId}}_PinkJellyfish {{ModId}}_BlueJellyfish {{ModId}}_FlameJellyfish {{ModId}}_Broombell {{ModId}}_SeaTurtle {{ModId}}_Yellowtail {{ModId}}_TreeSpiderCrab {{ModId}}_AppleSnail {{ModId}}_OrangeSnail {{ModId}}_Ghoulgill {{ModId}}_GardenSnail {{ModId}}_HermitCrab {{ModId}}_PinkHermitCrab {{ModId}}_OrangeStarfish {{ModId}}_Scallop",
                     "Delimiter": " "
                 },
                 {
@@ -235,7 +236,7 @@
                         "Leo",
                         3
                     ],
-                    "Value": "{{ModId}}_Pufferjelly {{ModId}}_MahiMahi {{ModId}}_WhaleShark {{ModId}}_BlueDolphin {{ModId}}_SeaTurtle {{ModId}}_AppleSnail {{ModId}}_RibbonEel {{ModId}}_TreeSpiderCrab {{ModId}}_LeopardStingray {{ModId}}_Yellowtail",
+                    "Value": "{{ModId}}_Pufferjelly {{ModId}}_MahiMahi {{ModId}}_WhaleShark {{ModId}}_BlueDolphin {{ModId}}_SeaTurtle {{ModId}}_AppleSnail {{ModId}}_OrangeSnail {{ModId}}_RibbonEel {{ModId}}_TreeSpiderCrab {{ModId}}_LeopardStingray {{ModId}}_Yellowtail",
                     "Delimiter": " "
                 },
                 {
@@ -355,7 +356,7 @@
                         "Vincent",
                         3
                     ],
-                    "Value": "{{ModId}}_GardenSnail {{ModId}}_AppleSnail {{ModId}}_PinkHermitCrab {{ModId}}_HermitCrab {{ModId}}_OrangeStarfish {{ModId}}_RedRockCrab",
+                    "Value": "{{ModId}}_GardenSnail {{ModId}}_AppleSnail {{ModId}}_OrangeSnail {{ModId}}_PinkHermitCrab {{ModId}}_HermitCrab {{ModId}}_OrangeStarfish {{ModId}}_RedRockCrab",
                     "Delimiter": " "
                 },
                 {
@@ -375,7 +376,7 @@
                         "Jas",
                         3
                     ],
-                    "Value": "{{ModId}}_PinkHermitCrab {{ModId}}_PinkJellyfish {{ModId}}_GardenSnail {{ModId}}_AppleSnail {{ModId}}_OrangeStarfish",
+                    "Value": "{{ModId}}_PinkHermitCrab {{ModId}}_PinkJellyfish {{ModId}}_GardenSnail {{ModId}}_AppleSnail {{ModId}}_OrangeSnail {{ModId}}_OrangeStarfish",
                     "Delimiter": " "
                 },
                 {

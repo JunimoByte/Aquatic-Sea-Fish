@@ -764,7 +764,7 @@
                         "fish_has_roe",
                         "season_summer",
                         "time_night",
-                        "color_yellow"
+                        "color_red"
                     ]
                 },
                 "{{ModId}}_TreeSpiderCrab": {
@@ -1000,10 +1000,7 @@
                         "fish_legendary",
                         "fish_asf_magmasunburst",
                         "fish_has_roe",
-                        "season_spring",
                         "season_summer",
-                        "season_fall",
-                        "season_winter",
                         "color_orange"
                     ]
                 },
@@ -1050,6 +1047,31 @@
                         "fish_legendary",
                         "fish_has_roe",
                         "season_summer",
+                        "color_orange"
+                    ]
+                },
+                "{{ModId}}_OrangeSnail": {
+                    "Name": "{{ModId}}_OrangeSnail",
+                    "DisplayName": "{{i18n:{{ModId}}_OrangeSnail.displayname}}",
+                    "Description": "{{i18n:{{ModId}}_OrangeSnail.description}}",
+                    "Type": "Fish",
+                    "Category": -4,
+                    "Price": 85,
+                    "Texture": "Mods/{{ModId}}/FishSprite",
+                    "SpriteIndex": 44,
+                    "Edibility": 5,
+                    "IsDrink": false,
+                    "ExcludeFromFishingCollection": false,
+                    "ExcludeFromShippingCollection": false,
+                    "ExcludeFromRandomSale": true,
+                    "ContextTags": [
+                        "fish_ocean",
+                        "fish_tropical",
+                        "fish_bottom_feeder",
+                        "fish_asf_orangesnail",
+                        "fish_has_roe",
+                        "season_summer",
+                        "time_night",
                         "color_orange"
                     ]
                 }
